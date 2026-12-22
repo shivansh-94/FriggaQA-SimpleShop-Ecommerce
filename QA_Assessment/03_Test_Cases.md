@@ -1,6 +1,6 @@
 # 03 — Test Cases
 **Product Under Test:** Code0 (CodeZero) VS Code Extension by Frigga Cloud  
-**Testing Repository:** SimpleShop-Ecommerce — https://github.com/GopalSwarang/SimpleShop-Ecommerce  
+**Testing Repository:** SimpleShop-Ecommerce — https://github.com/shivansh-94/FriggaQA-SimpleShop-Ecommerce  
 **Total Test Cases:** 30  
 **Document Version:** 1.0  
 **Date:** 2026-12-21  

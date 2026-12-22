@@ -7,7 +7,7 @@
 **Documentation:** https://www.frigga.cloud/docs/code0/install-and-connect
 
 **Testing Repository:** SimpleShop-Ecommerce  
-**Repository URL:** https://github.com/GopalSwarang/SimpleShop-Ecommerce  
+**Repository URL:** https://github.com/shivansh-94/FriggaQA-SimpleShop-Ecommerce  
 **Branch / Commit:** main / dd6ff29
 
 **Assessment Role:** Software Test Engineer Intern  

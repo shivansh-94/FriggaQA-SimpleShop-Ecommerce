@@ -3,7 +3,7 @@
 **Product Under Test:** Code0 by Frigga Cloud  
 **Marketplace:** https://marketplace.visualstudio.com/items?itemName=frigga.code0  
 **Documentation:** https://www.frigga.cloud/docs/code0/install-and-connect  
-**Testing Repository:** SimpleShop-Ecommerce — https://github.com/GopalSwarang/SimpleShop-Ecommerce  
+**Testing Repository:** SimpleShop-Ecommerce — https://github.com/shivansh-94/FriggaQA-SimpleShop-Ecommerce  
 **Report Date:** 2026-12-21  
 **Prepared by:** QA Analyst (Software Test Engineer Intern — Frigga Cloud Assessment)
 
@@ -74,7 +74,7 @@
 | Field | Value |
 |---|---|
 | Repository Name | SimpleShop-Ecommerce |
-| Repository URL | https://github.com/GopalSwarang/SimpleShop-Ecommerce |
+| Repository URL | https://github.com/shivansh-94/FriggaQA-SimpleShop-Ecommerce |
 | Local Path | C:\Users\shiva\Downloads\SimpleShop-Ecommerce |
 | Branch | main |
 | Latest Commit Hash | dd6ff29 |

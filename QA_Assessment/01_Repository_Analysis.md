@@ -1,6 +1,6 @@
 # 01 — Repository Analysis
 **Project:** SimpleShop-Ecommerce  
-**Repository:** https://github.com/GopalSwarang/SimpleShop-Ecommerce  
+**Repository:** https://github.com/shivansh-94/FriggaQA-SimpleShop-Ecommerce  
 **Branch:** main  
 **Latest Commit:** dd6ff29 — "Reset project for fresh development"  
 **Analysis Date:** 2026-12-21  

@@ -11,7 +11,7 @@
 | **Product Under Test** | Code0 — `frigga.code0` |
 | **Assessment Role** | Software Test Engineer Intern |
 | **Testing Repository** | SimpleShop-Ecommerce |
-| **Repository URL** | https://github.com/GopalSwarang/SimpleShop-Ecommerce |
+| **Repository URL** | https://github.com/shivansh-94/FriggaQA-SimpleShop-Ecommerce |
 | **Report Version** | 1.0 |
 | **Report Date** | 2026-12-21 |
 | **Report Status** | In Progress — Test Execution Pending |
@@ -114,8 +114,8 @@ The assessment uses the **SimpleShop-Ecommerce** repository — a full-stack e-c
 
 ## 7. Repository Selection and Justification
 
-**Selected repository:** SimpleShop-Ecommerce by GopalSwarang  
-**URL:** https://github.com/GopalSwarang/SimpleShop-Ecommerce
+**Selected repository:** SimpleShop-Ecommerce by shivansh-94  
+**URL:** https://github.com/shivansh-94/FriggaQA-SimpleShop-Ecommerce
 
 **Justification:**
 
